@@ -1,0 +1,8 @@
+.env
+.env.*
+*.sqlite
+*.db
+*.joblib
+*.pkl
+private/
+data/
